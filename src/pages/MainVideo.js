@@ -13,7 +13,7 @@ const MainVideo = () => {
     useGSAP(()=>{
         gsap.to(videoRef.current,{
             width: "100%", //너비가 꽉 차게 
-            borderRadius: "0",
+            borderRadius: "0px",
             ease: "none",  //linear 
             scrollTrigger: {
                 trigger:containerRef.current,
@@ -32,8 +32,8 @@ const MainVideo = () => {
             <h1>커넥트 웨이브가 <br/>
             그려가고 있습니다.</h1>
         </div>
-        <div className="video-wrap" >
-            <video autoPlay loop muted ref={videoRef}>
+        <div className="video-wrap"  ref={videoRef}>
+            <video autoPlay loop muted>
             <source src={videoData} type="video/mp4"/></video>
         </div>
     </section>

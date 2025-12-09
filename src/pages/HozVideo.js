@@ -20,6 +20,12 @@ const HozVideo = () => {
                 width: '80%',
                 height:'80vh',
                 borderRadius:'4rem'
+            })
+            .to('h2',{
+                opacity:0
+            },"<")
+            .to('.video-txt',{
+                opacity: 0.7
             });
                 //scrolltrigger 등록
                 ScrollTrigger.create({
@@ -30,7 +36,7 @@ const HozVideo = () => {
                     end: '+=3000',
                     scrub:1,
                     pin:true,
-                    markers: true
+                    markers: false
                 });
 
         },{scope:containerRef});
@@ -42,6 +48,16 @@ const HozVideo = () => {
             <video loop autoPlay muted ref={videoRef}>
                 <source src={videoData} type="video/mp4"/>
             </video>
+            <ul className="video-txt">
+                <li>
+                <span>Con</span> + <span>nect</span> → <span>Wave</span>
+                </li>
+                <li>
+                    <span>함께</span>
+                    <span>연결하고</span>
+                    <span>큰 파도를 만들어 내는 것</span>
+                </li>
+            </ul>
         </div>
         <h2>큰 파도를 만들어 냅니다.</h2>
     </section>
