@@ -1,9 +1,11 @@
 #marquee {
-    position: fixed;
-    top: 70%;
+    position: absolute;
+    top: 50%;
+    left: 0;
     z-index: 10;
-    /* left: 50%;
-    transform: translate(-50%); */
+    padding-right: 4rem;
+    /* 컨텐츠 사이즈에 맞춰 width 재설정 */
+    width: max-content; 
     ul {
         display: flex;
         justify-content: space-around;
