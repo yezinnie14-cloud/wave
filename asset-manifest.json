@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/wave/static/css/main.b6e7f9cc.css",
-    "main.js": "/wave/static/js/main.a100e2f9.js",
+    "main.js": "/wave/static/js/main.5765a850.js",
     "static/media/main_video.mp4": "/wave/static/media/main_video.3e4d92e5341fb7b40362.mp4",
     "static/media/main_slate.mp4": "/wave/static/media/main_slate.9302487f92b8286962d9.mp4",
     "static/media/imgi_13_business_top_consumer.png": "/wave/static/media/imgi_13_business_top_consumer.2b2b1e448ed210f53415.png",
@@ -28,10 +28,10 @@
     "static/media/다운로드.svg": "/wave/static/media/다운로드.ae4913ba7c5cccb96d46.svg",
     "index.html": "/wave/index.html",
     "main.b6e7f9cc.css.map": "/wave/static/css/main.b6e7f9cc.css.map",
-    "main.a100e2f9.js.map": "/wave/static/js/main.a100e2f9.js.map"
+    "main.5765a850.js.map": "/wave/static/js/main.5765a850.js.map"
   },
   "entrypoints": [
     "static/css/main.b6e7f9cc.css",
-    "static/js/main.a100e2f9.js"
+    "static/js/main.5765a850.js"
   ]
 }
