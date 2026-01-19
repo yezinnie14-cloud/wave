@@ -1,0 +1,37 @@
+{
+  "files": {
+    "main.css": "/wave/static/css/main.b6e7f9cc.css",
+    "main.js": "/wave/static/js/main.a100e2f9.js",
+    "static/media/main_video.mp4": "/wave/static/media/main_video.3e4d92e5341fb7b40362.mp4",
+    "static/media/main_slate.mp4": "/wave/static/media/main_slate.9302487f92b8286962d9.mp4",
+    "static/media/imgi_13_business_top_consumer.png": "/wave/static/media/imgi_13_business_top_consumer.2b2b1e448ed210f53415.png",
+    "static/media/imgi_10_business_top_summary.png": "/wave/static/media/imgi_10_business_top_summary.bd1fcadccc3a416b8185.png",
+    "static/media/page-01.jpg": "/wave/static/media/page-01.604b5e03ba36df83d360.jpg",
+    "static/media/page-03.jpg": "/wave/static/media/page-03.ab98f49f9237cca8172f.jpg",
+    "static/media/page-02.jpg": "/wave/static/media/page-02.5788dbc722e516996f4e.jpg",
+    "static/media/imgi_4_business_summary_flow_mo.svg": "/wave/static/media/imgi_4_business_summary_flow_mo.ccfb7c8797dd5bba00b2.svg",
+    "static/media/imgi_4_business_consumer_vs.svg": "/wave/static/media/imgi_4_business_consumer_vs.ac45b653bc3008510e9e.svg",
+    "static/media/scale-2.png": "/wave/static/media/scale-2.47e46eabbeb718cf6802.png",
+    "static/media/imgi_3_business_consumer_flow_mo.svg": "/wave/static/media/imgi_3_business_consumer_flow_mo.7a6150937bd456359853.svg",
+    "static/media/scale-1.png": "/wave/static/media/scale-1.5e125c35fa7f7eaa2bf5.png",
+    "static/media/imgi_2_business_consumer_flow.svg": "/wave/static/media/imgi_2_business_consumer_flow.686b00c36b584f9f8f2b.svg",
+    "static/media/item-07.svg": "/wave/static/media/item-07.fa4abe9a94bcfffbc47d.svg",
+    "static/media/item-04.svg": "/wave/static/media/item-04.5591cbbb5fa496a1372c.svg",
+    "static/media/item-08.svg": "/wave/static/media/item-08.75c7990946d59076b7d2.svg",
+    "static/media/item-06.svg": "/wave/static/media/item-06.96e2500ea316bb5ce43a.svg",
+    "static/media/imgi_1_connectwave.svg": "/wave/static/media/imgi_1_connectwave.fde2f1bf2a49eaacef13.svg",
+    "static/media/item-05.svg": "/wave/static/media/item-05.db768ed8d1dda7f961ab.svg",
+    "static/media/item-01.svg": "/wave/static/media/item-01.b165b3e2888346f9a00b.svg",
+    "static/media/item-03.svg": "/wave/static/media/item-03.fdee0c08cb4c55f527e8.svg",
+    "static/media/imgi_5_business_consumer_smartfinder.svg": "/wave/static/media/imgi_5_business_consumer_smartfinder.62dc5a1aa9340448888e.svg",
+    "static/media/item-02.svg": "/wave/static/media/item-02.f50e0e7d3fbfa2abb3d9.svg",
+    "static/media/다운로드.svg": "/wave/static/media/다운로드.ae4913ba7c5cccb96d46.svg",
+    "index.html": "/wave/index.html",
+    "main.b6e7f9cc.css.map": "/wave/static/css/main.b6e7f9cc.css.map",
+    "main.a100e2f9.js.map": "/wave/static/js/main.a100e2f9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b6e7f9cc.css",
+    "static/js/main.a100e2f9.js"
+  ]
+}
